@@ -35,10 +35,64 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-      - name: Update recent activity in README
-        uses: jamesgeorge007/github-activity-readme@master
+
+      - name: Fetch public events
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          COMMIT_MSG: "Update recent activity"
-          MAX_LINES: 6
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api "users/${{ github.repository_owner }}/events/public?per_page=100" > /tmp/events.json
+
+      - name: Write recent activity into README
+        run: |
+          python3 - <<'PY'
+          import json, re
+          events = json.load(open("/tmp/events.json"))
+          lines, seen = [], set()
+          for e in events:
+              repo = e["repo"]["name"]
+              link = f"[{repo}](https://github.com/{repo})"
+              kind, p = e["type"], e.get("payload", {})
+              if kind == "PushEvent":
+                  n = p.get("size") or p.get("distinct_size")
+                  text = f"⬆️ Pushed {n} commit{'s' if n != 1 else ''} to {link}" if n else f"⬆️ Pushed to {link}"
+              elif kind == "CreateEvent" and p.get("ref_type") == "repository":
+                  text = f"🎉 Created repository {link}"
+              elif kind == "CreateEvent":
+                  text = f"🌱 Created {p.get('ref_type')} `{p.get('ref')}` in {link}"
+              elif kind == "PullRequestEvent":
+                  pr = p["pull_request"]
+                  text = f"🔀 {p['action'].capitalize()} PR [#{pr['number']}]({pr['html_url']}) in {link}"
+              elif kind == "IssuesEvent":
+                  i = p["issue"]
+                  text = f"❗ {p['action'].capitalize()} issue [#{i['number']}]({i['html_url']}) in {link}"
+              elif kind == "ReleaseEvent":
+                  text = f"🚀 Released `{p['release']['tag_name']}` in {link}"
+              elif kind == "WatchEvent":
+                  text = f"⭐ Starred {link}"
+              elif kind == "ForkEvent":
+                  text = f"🍴 Forked {link}"
+              else:
+                  continue
+              if text in seen:
+                  continue
+              seen.add(text)
+              lines.append(f"{len(lines) + 1}. {text} <sub>· {e['created_at'][:10]}</sub>")
+              if len(lines) == 6:
+                  break
+          body = "\n".join(lines) or "_No recent public activity._"
+          readme = open("README.md", encoding="utf-8").read()
+          readme = re.sub(
+              r"<!--START_SECTION:activity-->.*?<!--END_SECTION:activity-->",
+              lambda m: f"<!--START_SECTION:activity-->\n{body}\n<!--END_SECTION:activity-->",
+              readme,
+              flags=re.S,
+          )
+          open("README.md", "w", encoding="utf-8").write(readme)
+          PY
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet README.md && exit 0
+          git commit -am "Update recent activity"
+          git push
