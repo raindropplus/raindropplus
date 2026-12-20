@@ -172,25 +172,16 @@ Built IPAC HRP, the EDUSROM education ERP and the Online Music Library for Bangl
 
 ## 🏅 Licenses & certifications
 
-#### 💠 Microsoft
-
 | Certification | Issued by | Date | Credential |
 |---|---|:-:|:-:|
+| **💠 Microsoft** | | | |
 | **Microsoft Certified Professional** — exams 70-480, 70-486, 70-487 | Microsoft | Nov 2015 | [View ↗](cert/mscp.png) |
 | **Microsoft Specialist:** Programming in HTML5 with JavaScript and CSS3 | Microsoft | Nov 2015 | [View ↗](cert/Screenshot%202026-12-20%20232311.png) |
-
-#### 🛡️ Application security
-
-| Certification | Issued by | Date | Credential |
-|---|---|:-:|:-:|
+| **🛡️ Application security** | | | |
 | OWASP Top 10 Application Security — **Node.js API** | Kontra (ThriveDX) | Jun 2023 | [View ↗](cert/Screenshot%202026-12-20%20233111.png) |
 | OWASP Top 10 Application Security — **TypeScript** | Kontra (ThriveDX) | Jun 2023 | [View ↗](cert/Screenshot%202026-12-20%20232828.png) |
 | OWASP Top 10 Application Security — **Node.js** | Kontra (ThriveDX) | Jun 2023 | [View ↗](cert/Screenshot%202026-12-20%20233022.png) |
-
-#### 🔐 Security awareness & compliance
-
-| Certification | Issued by | Date | Credential |
-|---|---|:-:|:-:|
+| **🔐 Security awareness & compliance** | | | |
 | Annual Information Security Policy Acknowledgement | UKG | Mar 2024 | [View ↗](cert/Screenshot%202026-12-20%20232540.png) |
 | Privacy Training | UKG | Feb 2024 | [View ↗](cert/Screenshot%202026-12-20%20232615.png) |
 | Bank Secrecy Act & Anti-Money Laundering | UKG | Feb 2024 | [View ↗](cert/Screenshot%202026-12-20%20232642.png) |
