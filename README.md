@@ -159,15 +159,32 @@ Built IPAC HRP, the EDUSROM education ERP and the Online Music Library for Bangl
 
 ---
 
-## 📊 GitHub stats
+## 📊 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=raindropplus&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raindropplus&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=8" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=raindropplus&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raindropplus&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=8" alt="Top languages" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=raindropplus&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
 </p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=raindropplus&theme=tokyo-night&hide_border=true&radius=10&area=true" alt="Contribution graph" />
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raindropplus/raindropplus/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raindropplus/raindropplus/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/raindropplus/raindropplus/output/github-snake.svg" />
+  </picture>
+</p>
+
+### ⚡ Recent activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+<sub>🔄 The snake and recent activity refresh automatically every 6 hours via GitHub Actions.</sub>
 
 ---
 
