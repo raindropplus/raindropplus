@@ -169,7 +169,7 @@ Built IPAC HRP, the EDUSROM education ERP and the Online Music Library for Bangl
   <img src="https://streak-stats.demolab.com?user=raindropplus&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
 </p>
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=raindropplus&theme=tokyo-night&hide_border=true&radius=10&area=true" alt="Contribution graph" />
+  <img width="100%" src="https://ghchart.rshah.org/0ea5e9/raindropplus" alt="Contribution calendar" />
 </p>
 <p align="center">
   <picture>
