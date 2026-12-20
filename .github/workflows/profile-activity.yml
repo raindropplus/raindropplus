@@ -33,6 +33,8 @@ jobs:
   recent-activity:
     runs-on: ubuntu-latest
     steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
       - name: Update recent activity in README
         uses: jamesgeorge007/github-activity-readme@master
         env:
