@@ -5,6 +5,11 @@
 <h3 align="center">Senior Software Engineer · Backend & AI Engineering</h3>
 
 <p align="center">
+  <a href="cert/mscp.png"><img src="cert/mscp.png" width="440" alt="Microsoft Certified Professional certificate" /></a><br/>
+  <sub>🏅 <b>Microsoft Certified Professional</b></sub>
+</p>
+
+<p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3500&pause=900&color=0EA5E9&center=true&vCenter=true&width=640&lines=Building+AI+agents+on+Amazon+Bedrock+%2B+Claude;Serverless+architecture+on+AWS;Scalable+Node.js+%2F+TypeScript+APIs;10%2B+years+shipping+production+software" alt="Typing intro" />
   </a>
