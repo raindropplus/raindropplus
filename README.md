@@ -1,7 +1,8 @@
 <!-- Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=200&section=header&text=Md.%20Humayun%20Kabir&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Senior%20Software%20Engineer%20%C2%B7%20Backend%20%26%20AI%20Engineering&descAlignY=58&descSize=17" width="100%" alt="Md. Humayun Kabir" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=150&section=header" width="100%" alt="" />
+
+<h1 align="center">Md. Humayun Kabir</h1>
+<h3 align="center">Senior Software Engineer · Backend & AI Engineering</h3>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
