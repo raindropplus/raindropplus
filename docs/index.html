@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Md. Humayun Kabir, Senior Software Engineer</title>
+<meta name="description" content="Senior Software Engineer in Dhaka building backend systems, serverless AWS architecture and AI agents on Amazon Bedrock." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink: #0e1b2c;
+    --slate: #4a5a70;
+    --line: #d6dee8;
+    --paper: #f6f8fb;
+    --white: #ffffff;
+    --navy: #1e3a8a;
+    --sky: #0ea5e9;
+    --sky-soft: #e3f4fc;
+    --display: "Bricolage Grotesque", "Segoe UI", sans-serif;
+    --body: "Instrument Sans", "Segoe UI", sans-serif;
+    --wrap: 1120px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 400 17px/1.6 var(--body);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--navy); text-underline-offset: 3px; }
+  a:hover { color: var(--sky); }
+  :focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; border-radius: 4px; }
+  .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 28px; }
+
+  /* nav */
+  .nav { position: sticky; top: 0; z-index: 10; background: rgba(246, 248, 251, .92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .nav strong { font: 600 17px var(--display); letter-spacing: -.01em; }
+  .nav ul { display: flex; gap: 24px; list-style: none; margin: 0; padding: 0; font-size: 15px; }
+  .nav ul a { color: var(--slate); text-decoration: none; }
+  .nav ul a:hover { color: var(--ink); }
+
+  /* hero */
+  .hero { padding: 72px 0 64px; border-bottom: 1px solid var(--line); background: var(--white); }
+  .hero .wrap { display: grid; grid-template-columns: 1.05fr 1fr; gap: 56px; align-items: center; }
+  .hero h1 { font: 800 clamp(44px, 6vw, 76px)/0.98 var(--display); letter-spacing: -.035em; margin: 0 0 20px; }
+  .hero .role { font: 600 21px/1.35 var(--display); color: var(--navy); margin: 0 0 18px; }
+  .hero p.lede { max-width: 34em; color: var(--slate); margin: 0 0 28px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; padding: 11px 20px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; border: 1.5px solid var(--navy); }
+  .btn.primary { background: var(--navy); color: var(--white); }
+  .btn.primary:hover { background: var(--ink); border-color: var(--ink); color: var(--white); }
+  .btn.ghost { color: var(--navy); }
+  .btn.ghost:hover { background: var(--sky-soft); color: var(--navy); }
+
+  .diagram { width: 100%; height: auto; display: block; }
+  .diagram figcaption { font-size: 14px; color: var(--slate); margin-top: 10px; }
+  .node rect { fill: var(--white); stroke: var(--line); stroke-width: 1.5; }
+  .node.key rect { fill: var(--navy); stroke: var(--navy); }
+  .node text { font: 600 14px var(--body); fill: var(--ink); }
+  .node .sub { font: 400 12px var(--body); fill: var(--slate); }
+  .node.key text { fill: var(--white); }
+  .node.key .sub { fill: #bfd3ff; }
+  .wire { stroke: var(--line); stroke-width: 2; fill: none; }
+  .flow { stroke: var(--sky); stroke-width: 2.5; fill: none; stroke-dasharray: 8 220; stroke-linecap: round; animation: flow 3.2s linear infinite; }
+  @keyframes flow { from { stroke-dashoffset: 228; } to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) { .flow { animation: none; stroke-dasharray: none; opacity: .35; } html { scroll-behavior: auto; } }
+
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 48px; border-top: 1px solid var(--line); }
+  .facts div { padding: 18px 0 0; }
+  .facts b { display: block; font: 700 18px var(--display); }
+  .facts span { display: block; color: var(--slate); font-size: 15px; line-height: 1.4; margin-top: 2px; }
+
+  /* sections */
+  section { padding: 80px 0; border-bottom: 1px solid var(--line); }
+  section h2 { font: 800 40px/1.05 var(--display); letter-spacing: -.025em; margin: 0 0 12px; }
+  section .intro { color: var(--slate); max-width: 40em; margin: 0 0 40px; }
+  .split { display: grid; grid-template-columns: 280px 1fr; gap: 48px; }
+  .split > header { position: sticky; top: 96px; align-self: start; }
+
+  /* timeline */
+  .timeline { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); }
+  .timeline li { position: relative; padding: 0 0 40px 32px; }
+  .timeline li:last-child { padding-bottom: 0; }
+  .timeline li::before { content: ""; position: absolute; left: -7px; top: 8px; width: 12px; height: 12px; border-radius: 50%; background: var(--white); border: 2px solid var(--slate); }
+  .timeline li.now::before { background: var(--sky); border-color: var(--sky); box-shadow: 0 0 0 5px var(--sky-soft); }
+  .timeline h3 { font: 700 21px/1.25 var(--display); margin: 0; }
+  .timeline .where { color: var(--navy); font-weight: 600; margin: 2px 0 2px; }
+  .timeline time { color: var(--slate); font-size: 15px; }
+  .timeline ul { margin: 12px 0 0; padding-left: 18px; max-width: 46em; }
+  .timeline ul li { padding: 0 0 6px; }
+  .timeline ul li::before { display: none; }
+  .timeline p { margin: 10px 0 0; max-width: 46em; }
+
+  /* projects */
+  .projects { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .projects li { display: grid; grid-template-columns: 1fr 1.4fr; gap: 32px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+  .projects h3 { font: 700 20px/1.3 var(--display); margin: 0; }
+  .projects p { margin: 0; color: var(--slate); }
+  .projects .tags { display: block; margin-top: 6px; font-size: 14px; color: var(--navy); }
+  .projects.repos h3 a { text-decoration: none; }
+  .projects.repos h3 a:hover { text-decoration: underline; }
+
+  /* stack */
+  .stack { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px 48px; }
+  .stack h3 { font: 700 18px var(--display); margin: 0 0 8px; }
+  .stack p { margin: 0; color: var(--slate); }
+  .stack .lead { grid-column: 1 / -1; background: var(--white); border: 1px solid var(--line); border-left: 4px solid var(--sky); border-radius: 10px; padding: 22px 26px; }
+  .stack .lead p { color: var(--ink); }
+
+  /* certifications */
+  .certs { width: 100%; border-collapse: collapse; background: var(--white); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .certs th, .certs td { text-align: left; padding: 13px 18px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .certs thead th { font-size: 14px; font-weight: 600; color: var(--slate); background: var(--paper); }
+  .certs tbody th { font: 700 16px var(--display); color: var(--navy); background: var(--sky-soft); padding-top: 10px; padding-bottom: 10px; }
+  .certs td:nth-child(3) { white-space: nowrap; color: var(--slate); }
+  .certs td:last-child { text-align: right; white-space: nowrap; }
+  .certs tr:last-child td { border-bottom: 0; }
+
+  .edu { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px 48px; list-style: none; padding: 0; margin: 48px 0 0; }
+  .edu b { display: block; font: 700 17px var(--display); }
+  .edu span { color: var(--slate); font-size: 15px; }
+
+  /* contact */
+  .contact { background: var(--navy); color: var(--white); border: 0; }
+  .contact h2 { color: var(--white); }
+  .contact .intro { color: #c7d5f5; }
+  .contact a { color: var(--white); }
+  .contact a:hover { color: #9fdcff; }
+  .contact .big { font: 700 clamp(26px, 4vw, 40px)/1.2 var(--display); letter-spacing: -.02em; display: inline-block; margin-bottom: 24px; }
+  .contact ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 12px 28px; }
+  footer { background: var(--ink); color: #93a3b8; font-size: 14px; padding: 22px 0; }
+
+  @media (max-width: 900px) {
+    .hero .wrap, .split, .projects li { grid-template-columns: 1fr; gap: 28px; }
+    .split > header { position: static; }
+    .nav ul { display: none; }
+    .hero { padding-top: 48px; }
+    section { padding: 56px 0; }
+    .projects li { gap: 6px; }
+  }
+  @media (max-width: 620px) {
+    .stack, .edu, .facts { grid-template-columns: 1fr; }
+    .certs thead { display: none; }
+    .certs tr { display: grid; grid-template-columns: 1fr auto; }
+    .certs td { border: 0; padding: 4px 16px; }
+    .certs td:first-child { grid-column: 1 / -1; padding-top: 14px; font-weight: 500; }
+    .certs td:nth-child(2) { grid-column: 1 / -1; color: var(--slate); }
+    .certs td:last-child { padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+    .certs td:nth-child(3) { padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+    .certs tbody th { display: block; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <strong>Humayun Kabir</strong>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#stack">Stack</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Md. Humayun Kabir</h1>
+      <p class="role">Senior Software Engineer, backend and AI engineering</p>
+      <p class="lede">I design serverless systems on AWS and build AI agents on Amazon Bedrock with Claude and Nova. Over 10 years I've shipped ERPs, health tech, banking apps and a B2B marketplace, and I lead the backend teams that build them.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:raindropplus11@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/humayun-kabir-754864119" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/raindropplus" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+
+    <figure class="diagram" style="margin:0">
+      <svg viewBox="0 0 520 380" class="diagram" role="img" aria-labelledby="dtitle">
+        <title id="dtitle">The kind of system I build: a request flows from the client through API Gateway to a Lambda-based agent that calls Amazon Bedrock, searches vectors and stores data in Aurora PostgreSQL.</title>
+        <!-- wires -->
+        <path class="wire" d="M100 70 H200" />
+        <path class="wire" d="M320 70 H420" />
+        <path class="wire" d="M260 100 V170" />
+        <path class="wire" d="M260 230 C260 270 110 260 110 300" />
+        <path class="wire" d="M260 230 V300" />
+        <path class="wire" d="M260 230 C260 270 410 260 410 300" />
+        <!-- moving request -->
+        <path class="flow" d="M100 70 H200 M260 100 V170 M260 230 C260 270 410 260 410 300" />
+        <path class="flow" style="animation-delay:-1.6s" d="M320 70 H420 M260 230 V300 M260 230 C260 270 110 260 110 300" />
+
+        <g class="node"><rect x="10" y="40" width="90" height="60" rx="10"/><text x="55" y="68" text-anchor="middle">Client</text><text class="sub" x="55" y="86" text-anchor="middle">React, Next.js</text></g>
+        <g class="node"><rect x="200" y="40" width="120" height="60" rx="10"/><text x="260" y="68" text-anchor="middle">API Gateway</text><text class="sub" x="260" y="86" text-anchor="middle">Cognito auth</text></g>
+        <g class="node"><rect x="420" y="40" width="90" height="60" rx="10"/><text x="465" y="68" text-anchor="middle">CloudWatch</text><text class="sub" x="465" y="86" text-anchor="middle">Datadog</text></g>
+        <g class="node key"><rect x="170" y="170" width="180" height="60" rx="10"/><text x="260" y="197" text-anchor="middle">AI agent on Lambda</text><text class="sub" x="260" y="215" text-anchor="middle">Node.js, TypeScript</text></g>
+        <g class="node"><rect x="40" y="300" width="140" height="60" rx="10"/><text x="110" y="327" text-anchor="middle">Amazon Bedrock</text><text class="sub" x="110" y="345" text-anchor="middle">Claude, Nova</text></g>
+        <g class="node"><rect x="200" y="300" width="120" height="60" rx="10"/><text x="260" y="327" text-anchor="middle">Vector search</text><text class="sub" x="260" y="345" text-anchor="middle">RAG, memory</text></g>
+        <g class="node"><rect x="340" y="300" width="140" height="60" rx="10"/><text x="410" y="327" text-anchor="middle">Aurora PostgreSQL</text><text class="sub" x="410" y="345" text-anchor="middle">S3, DynamoDB</text></g>
+      </svg>
+      <figcaption>The kind of system I build day to day: a tool-calling AI agent behind a serverless API.</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap">
+    <div class="facts">
+      <div><b>10+ years</b><span>building production software</span></div>
+      <div><b>Leading backend</b><span>at Strivenith Ventures with nFACT</span></div>
+      <div><b>13 certifications</b><span>including Microsoft Certified Professional</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="work">
+    <div class="wrap split">
+      <header>
+        <h2>Work</h2>
+        <p class="intro">Six companies, from .NET ERPs to serverless AI.</p>
+      </header>
+      <ol class="timeline" reversed>
+        <li class="now">
+          <h3>Senior Software Engineer, backend and AI engineering</h3>
+          <p class="where">Strivenith Ventures Ltd., with nFACT</p>
+          <time>Nov 2024 to present</time>
+          <ul>
+            <li>Lead backend development of nFACT, a B2B SaaS platform that connects buyers with verified electrical, fire and life safety, security and automation providers across the US.</li>
+            <li>Led the nFACT AI Agent on Amazon Bedrock with Claude and Nova: tool calling, RAG, vector search, memory and vendor search.</li>
+            <li>Designed the serverless AWS architecture and tuned PostgreSQL schemas, queries and Lambda performance.</li>
+            <li>Integrated Sage, Outreach, Apollo and Mailgun, and run CI/CD across dev, QA, UAT, demo and production.</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Senior Software Engineer</h3>
+          <p class="where">RootNext Solutions, with Greenlight</p>
+          <time>Feb 2023 to Oct 2024</time>
+          <ul>
+            <li>Built k6 and JMeter performance-testing frameworks and Jest and Cypress end-to-end suites for Greenlight, a family banking app.</li>
+            <li>Set up GitHub Actions pipelines with Slack notifications and Datadog monitoring.</li>
+            <li>Worked with Docker, Kubernetes, GraphQL, gRPC, Next.js and Nest.js.</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Senior Software Developer</h3>
+          <p class="where">Renssoft Solutions Ltd.</p>
+          <time>Nov 2021 to Feb 2023</time>
+          <p>Built Digital RX and PRS, desktop and web prescription apps, and Market Pro for data analysis, with React, Electron, GraphQL, AWS Lambda, DynamoDB and Elasticsearch.</p>
+        </li>
+        <li>
+          <h3>Senior Web Developer</h3>
+          <p class="where">One ICT Ltd.</p>
+          <time>May 2021 to Nov 2021</time>
+          <p>Built Bongobaba (e-commerce), No Chinta (health tech) and the BRRI Rice Solution app with React, Express, Angular.js and MongoDB.</p>
+        </li>
+        <li>
+          <h3>Senior Programmer</h3>
+          <p class="where">Aplos Global Limited</p>
+          <time>Jan 2019 to May 2021</time>
+          <p>Built the APOS ERP HRM and payroll modules with ASP.NET MVC and SQL Server, including fingerprint attendance.</p>
+        </li>
+        <li>
+          <h3>Programmer</h3>
+          <p class="where">IPAC Software Limited</p>
+          <time>Apr 2016 to Jan 2019</time>
+          <p>Built IPAC HRP, the EDUSROM education ERP and the Online Music Library for Bangladesh Betar with ASP.NET MVC and SQL Server.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <p class="intro">Products I've built or led at work.</p>
+      <ul class="projects">
+        <li><h3>nFACT platform and AI agent</h3><p>B2B vendor marketplace with AI-powered search and compliance management.<span class="tags">Bedrock, Claude, Nova, Lambda, PostgreSQL</span></p></li>
+        <li><h3>Greenlight apps</h3><p>Performance and end-to-end testing for a family banking app.<span class="tags">k6, JMeter, Jest, Cypress, GitHub Actions</span></p></li>
+        <li><h3>Digital RX and PRS</h3><p>Prescription writing apps for desktop and web.<span class="tags">React, Electron, GraphQL, DynamoDB</span></p></li>
+        <li><h3>BRRI Rice Solution</h3><p>Backend and admin panel for the Bangladesh Rice Research Institute app on Google Play.<span class="tags">Express, MongoDB, Angular.js</span></p></li>
+        <li><h3>Bongobaba and No Chinta</h3><p>An e-commerce platform and a health tech platform.<span class="tags">React, Express, MongoDB</span></p></li>
+        <li><h3>APOS ERP and IPAC Education ERP</h3><p>ERPs for industry, administration, schools and colleges.<span class="tags">ASP.NET MVC, SQL Server</span></p></li>
+        <li><h3>Online Music Library</h3><p>Music library for Bangladesh Betar, the national radio.<span class="tags">ASP.NET MVC, SQL Server</span></p></li>
+      </ul>
+
+      <h2 style="margin-top:64px">On GitHub</h2>
+      <p class="intro">Open-source practice projects.</p>
+      <ul class="projects repos">
+        <li><h3><a href="https://github.com/raindropplus/blog-microservices-app" target="_blank" rel="noopener">blog-microservices-app</a></h3><p>A blog built as a set of microservices.<span class="tags">TypeScript, Node.js</span></p></li>
+        <li><h3><a href="https://github.com/raindropplus/bolg-app-tRPC" target="_blank" rel="noopener">bolg-app-tRPC</a></h3><p>Blog app with end-to-end type-safe APIs.<span class="tags">TypeScript, tRPC</span></p></li>
+        <li><h3><a href="https://github.com/raindropplus/ticketing" target="_blank" rel="noopener">ticketing</a></h3><p>Ticketing application.<span class="tags">TypeScript</span></p></li>
+        <li><h3><a href="https://github.com/raindropplus/practice-TDD" target="_blank" rel="noopener">practice-TDD</a></h3><p>Test-driven development practice.<span class="tags">Node.js, TypeScript, Jest</span></p></li>
+        <li><h3><a href="https://github.com/raindropplus/K6-performance-test" target="_blank" rel="noopener">K6-performance-test</a></h3><p>Load and performance testing scripts.<span class="tags">JavaScript, k6</span></p></li>
+        <li><h3><a href="https://github.com/raindropplus/CoreWebApplication" target="_blank" rel="noopener">CoreWebApplication</a></h3><p>.NET Core backend with an Angular frontend.<span class="tags">C#, Angular</span></p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="stack">
+    <div class="wrap">
+      <h2>Stack</h2>
+      <p class="intro">What I use, grouped by where it sits in a system.</p>
+      <div class="stack">
+        <div class="lead">
+          <h3>AI and LLMs</h3>
+          <p>Amazon Bedrock, Bedrock Guardrails, Anthropic Claude, Amazon Nova, RAG, vector search, agent tool calling, Claude Code</p>
+        </div>
+        <div><h3>Backend</h3><p>Node.js, Express, Nest.js, TypeScript, REST, GraphQL, gRPC, tRPC, microservices, Sequelize</p></div>
+        <div><h3>Cloud and DevOps</h3><p>AWS Lambda, API Gateway, S3, RDS and Aurora, DynamoDB, Cognito, SES, Amplify, IAM, VPC, CloudWatch, Serverless Framework, Docker, Kubernetes, GitHub Actions, Datadog</p></div>
+        <div><h3>Frontend</h3><p>React, Next.js, Redux, Angular, Electron, Blueprint.js, Material UI</p></div>
+        <div><h3>Databases</h3><p>PostgreSQL, SQL Server, MySQL, MongoDB, DynamoDB, Elasticsearch</p></div>
+        <div><h3>Testing</h3><p>Jest, Cypress, k6, JMeter</p></div>
+        <div><h3>Microsoft</h3><p>ASP.NET Core, MVC, Web API, Entity Framework, LINQ, WPF, WCF</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <div class="wrap">
+      <h2>Certifications</h2>
+      <p class="intro">Each certificate opens in a new tab.</p>
+      <table class="certs">
+        <thead><tr><th scope="col">Certification</th><th scope="col">Issued by</th><th scope="col">Date</th><th scope="col"><span style="position:absolute;left:-9999px">Certificate</span></th></tr></thead>
+        <tbody id="cert-rows"></tbody>
+      </table>
+
+      <ul class="edu">
+        <li><b>M.Sc in Mathematics</b><span>Govt. Edward College, Pabna</span></li>
+        <li><b>B.Sc in Mathematics</b><span>Govt. Edward College, Pabna</span></li>
+        <li><b>Professional Diploma in Enterprise Systems Analysis and Design (C#.NET)</b><span>Daffodil Institute of IT, 900 hours</span></li>
+        <li><b>Web Application Development (.NET)</b><span>BASIS Institute of Technology and Management</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <p class="intro">Open to conversations about backend, cloud and AI engineering roles.</p>
+      <a class="big" href="mailto:raindropplus11@gmail.com">raindropplus11@gmail.com</a>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/humayun-kabir-754864119" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/raindropplus" target="_blank" rel="noopener">GitHub</a></li>
+        <li>Dhaka, Bangladesh</li>
+        <li>English and Bangla</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© <span id="year">2026</span> Md. Humayun Kabir</div></footer>
+
+<script>
+  const base = "https://github.com/raindropplus/raindropplus/blob/main/cert/";
+  const s = (t) => "Screenshot%202026-12-20%20" + t + ".png";
+  const groups = [
+    ["Microsoft", [
+      ["Microsoft Certified Professional (exams 70-480, 70-486, 70-487)", "Microsoft", "Nov 2015", "mscp.png"],
+      ["Microsoft Specialist: Programming in HTML5 with JavaScript and CSS3", "Microsoft", "Nov 2015", s("232311")],
+    ]],
+    ["Application security", [
+      ["OWASP Top 10 Application Security for Node.js API", "Kontra (ThriveDX)", "Jun 2023", s("233111")],
+      ["OWASP Top 10 Application Security for TypeScript", "Kontra (ThriveDX)", "Jun 2023", s("232828")],
+      ["OWASP Top 10 Application Security for Node.js", "Kontra (ThriveDX)", "Jun 2023", s("233022")],
+    ]],
+    ["Security awareness and compliance", [
+      ["Annual Information Security Policy Acknowledgement", "UKG", "Mar 2024", s("232540")],
+      ["Privacy Training", "UKG", "Feb 2024", s("232615")],
+      ["Bank Secrecy Act and Anti-Money Laundering", "UKG", "Feb 2024", s("232642")],
+      ["KnowBe4 Security Awareness Training 2024", "Greenlight Security, KnowBe4", "Feb 2024", s("232421")],
+      ["Social Engineering Red Flags", "Greenlight Security, KnowBe4", "Feb 2024", s("232445")],
+      ["Security for Finance", "Greenlight Security, KnowBe4", "Feb 2024", s("232716")],
+      ["Identity Theft Tricks and Tactics", "BAI", "Mar 2023", s("232938")],
+      ["BSA and AML: Essentials", "BAI", "Mar 2023", s("232955")],
+    ]],
+  ];
+  const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  document.getElementById("cert-rows").innerHTML = groups.map(([g, rows]) =>
+    `<tr><th colspan="4" scope="rowgroup">${esc(g)}</th></tr>` +
+    rows.map(([c, by, d, f]) =>
+      `<tr><td>${esc(c)}</td><td>${esc(by)}</td><td>${d}</td><td><a href="${base}${f}" target="_blank" rel="noopener" aria-label="View certificate: ${esc(c)} (opens in a new tab)">View</a></td></tr>`
+    ).join("")
+  ).join("");
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
