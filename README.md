@@ -5,7 +5,8 @@
 <h3 align="center">Senior Software Engineer · Backend & AI Engineering</h3>
 
 <p align="center">
-  <a href="cert/mscp.png" title="View certificate"><img src="cert/mcp-card.svg" width="520" alt="Microsoft Certified Professional — exams 70-480, 70-486, 70-487" /></a>
+  <a href="cert/mscp.png" title="View certificate"><img src="cert/mcp-card.svg" width="520" alt="Microsoft Certified Professional — exams 70-480, 70-486, 70-487" /></a><br/>
+  <sub><a href="#-licenses--certifications">🏅 View all 13 certifications ↓</a></sub>
 </p>
 
 <p align="center">
@@ -169,14 +170,44 @@ Built IPAC HRP, the EDUSROM education ERP and the Online Music Library for Bangl
 
 ---
 
-## 🎓 Education & certifications
+## 🏅 Licenses & certifications
+
+#### 💠 Microsoft
+
+| Certification | Issued by | Date | Credential |
+|---|---|:-:|:-:|
+| **Microsoft Certified Professional** — exams 70-480, 70-486, 70-487 | Microsoft | Nov 2015 | [View ↗](cert/mscp.png) |
+| **Microsoft Specialist:** Programming in HTML5 with JavaScript and CSS3 | Microsoft | Nov 2015 | [View ↗](cert/Screenshot%202026-12-20%20232311.png) |
+
+#### 🛡️ Application security
+
+| Certification | Issued by | Date | Credential |
+|---|---|:-:|:-:|
+| OWASP Top 10 Application Security — **Node.js API** | Kontra (ThriveDX) | Jun 2023 | [View ↗](cert/Screenshot%202026-12-20%20233111.png) |
+| OWASP Top 10 Application Security — **TypeScript** | Kontra (ThriveDX) | Jun 2023 | [View ↗](cert/Screenshot%202026-12-20%20232828.png) |
+| OWASP Top 10 Application Security — **Node.js** | Kontra (ThriveDX) | Jun 2023 | [View ↗](cert/Screenshot%202026-12-20%20233022.png) |
+
+#### 🔐 Security awareness & compliance
+
+| Certification | Issued by | Date | Credential |
+|---|---|:-:|:-:|
+| Annual Information Security Policy Acknowledgement | UKG | Mar 2024 | [View ↗](cert/Screenshot%202026-12-20%20232540.png) |
+| Privacy Training | UKG | Feb 2024 | [View ↗](cert/Screenshot%202026-12-20%20232615.png) |
+| Bank Secrecy Act & Anti-Money Laundering | UKG | Feb 2024 | [View ↗](cert/Screenshot%202026-12-20%20232642.png) |
+| KnowBe4 Security Awareness Training 2024 | Greenlight Security · KnowBe4 | Feb 2024 | [View ↗](cert/Screenshot%202026-12-20%20232421.png) |
+| Social Engineering Red Flags | Greenlight Security · KnowBe4 | Feb 2024 | [View ↗](cert/Screenshot%202026-12-20%20232445.png) |
+| Security for Finance | Greenlight Security · KnowBe4 | Feb 2024 | [View ↗](cert/Screenshot%202026-12-20%20232716.png) |
+| Identity Theft Tricks and Tactics | BAI | Mar 2023 | [View ↗](cert/Screenshot%202026-12-20%20232938.png) |
+| BSA and AML: Essentials | BAI | Mar 2023 | [View ↗](cert/Screenshot%202026-12-20%20232955.png) |
+
+---
+
+## 🎓 Education & training
 
 - 🎓 **M.Sc in Mathematics** · Govt. Edward College, Pabna
 - 🎓 **B.Sc in Mathematics** · Govt. Edward College, Pabna
-- 🏅 **Microsoft certified:** 70-480 (HTML5, JavaScript & CSS3) · 70-486 (ASP.NET MVC) · 70-487 (Azure & Web Services)
 - 📜 Professional Diploma in Enterprise Systems Analysis & Design (C#.NET) · Daffodil Institute of IT (900 hours)
 - 📜 Web Application Development (.NET) · BASIS Institute of Technology & Management (BITM)
-- 🔐 Node.js API Security Training · Kontra
 
 ---
 
