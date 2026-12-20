@@ -5,8 +5,7 @@
 <h3 align="center">Senior Software Engineer · Backend & AI Engineering</h3>
 
 <p align="center">
-  <a href="cert/mscp.png"><img src="cert/mscp.png" width="440" alt="Microsoft Certified Professional certificate" /></a><br/>
-  <sub>🏅 <b>Microsoft Certified Professional</b></sub>
+  <a href="cert/mscp.png" title="View certificate"><img src="cert/mcp-card.svg" width="520" alt="Microsoft Certified Professional — exams 70-480, 70-486, 70-487" /></a>
 </p>
 
 <p align="center">
