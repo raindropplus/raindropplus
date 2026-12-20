@@ -61,7 +61,24 @@ English · Bangla
   <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,postgres,mysql,mongodb,dynamodb,elasticsearch,jest,cs,dotnet&perline=12" alt="Cloud, data and tooling" />
 </p>
 
-<details>
+<p align="center"><b>☁️ AWS services</b></p>
+<p align="center">
+  <img src="https://icon.icepanel.io/AWS/svg/Compute/Lambda.svg" width="48" height="48" alt="Lambda" title="Lambda" />
+  <img src="https://icon.icepanel.io/AWS/svg/App-Integration/API-Gateway.svg" width="48" height="48" alt="API Gateway" title="API Gateway" />
+  <img src="https://icon.icepanel.io/AWS/svg/Storage/Simple-Storage-Service.svg" width="48" height="48" alt="S3" title="S3" />
+  <img src="https://icon.icepanel.io/AWS/svg/Database/RDS.svg" width="48" height="48" alt="RDS" title="RDS" />
+  <img src="https://icon.icepanel.io/AWS/svg/Database/Aurora.svg" width="48" height="48" alt="Aurora" title="Aurora" />
+  <img src="https://icon.icepanel.io/AWS/svg/Database/DynamoDB.svg" width="48" height="48" alt="DynamoDB" title="DynamoDB" />
+  <img src="https://icon.icepanel.io/AWS/svg/Security-Identity-Compliance/Cognito.svg" width="48" height="48" alt="Cognito" title="Cognito" />
+  <img src="https://icon.icepanel.io/AWS/svg/Business-Applications/Simple-Email-Service.svg" width="48" height="48" alt="SES" title="SES" />
+  <img src="https://icon.icepanel.io/AWS/svg/Front-End-Web-Mobile/Amplify.svg" width="48" height="48" alt="Amplify" title="Amplify" />
+  <img src="https://icon.icepanel.io/AWS/svg/Security-Identity-Compliance/Identity-and-Access-Management.svg" width="48" height="48" alt="IAM" title="IAM" />
+  <img src="https://icon.icepanel.io/AWS/svg/Networking-Content-Delivery/Virtual-Private-Cloud.svg" width="48" height="48" alt="VPC" title="VPC" />
+  <img src="https://icon.icepanel.io/AWS/svg/Management-Governance/CloudWatch.svg" width="48" height="48" alt="CloudWatch" title="CloudWatch" />
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/bedrock-color.svg" width="48" height="48" alt="Bedrock" title="Bedrock" />
+</p>
+
+<details open>
 <summary><b>See the full stack</b></summary>
 <br/>
 
