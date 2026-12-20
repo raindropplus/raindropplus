@@ -1,33 +1,72 @@
-<h1 align="center">Hi 👋, I'm Md. Humayun Kabir</h1>
-<h3 align="center">Senior Software Engineer · Backend & AI Engineering · 10+ years building full-stack, cloud and AI-powered products</h3>
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=200&section=header&text=Md.%20Humayun%20Kabir&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Senior%20Software%20Engineer%20%C2%B7%20Backend%20%26%20AI%20Engineering&descAlignY=58&descSize=17" width="100%" alt="Md. Humayun Kabir" />
+</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/humayun-kabir-754864119"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:raindropplus11@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Dhaka,_Bangladesh-555555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Dhaka, Bangladesh" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3500&pause=900&color=0EA5E9&center=true&vCenter=true&width=640&lines=Building+AI+agents+on+Amazon+Bedrock+%2B+Claude;Serverless+architecture+on+AWS;Scalable+Node.js+%2F+TypeScript+APIs;10%2B+years+shipping+production+software" alt="Typing intro" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/humayun-kabir-754864119"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:raindropplus11@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Dhaka-Bangladesh-006A4E?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=raindropplus&style=for-the-badge&color=0ea5e9&label=Profile+views" alt="Profile views" />
 </p>
 
 ---
 
-### 🚀 About me
+## 👨‍💻 About me
 
-Senior Software Engineer with **10.5 years** of experience across front-end and back-end development, cloud and serverless architecture, and AI engineering. I lead backend teams, mentor developers, and ship high-quality software with Agile practices.
+I'm a **Senior Software Engineer with 10.5 years of experience** across backend, frontend, cloud/serverless and AI engineering. I lead backend teams, mentor developers and ship reliable software with Agile practices.
 
-- 🤖 Building AI agents with **Amazon Bedrock, Anthropic Claude and Amazon Nova**: tool calling, RAG, vector search, conversational memory and guardrails
-- ☁️ Designing **serverless systems on AWS**: Lambda, API Gateway, S3, RDS/Aurora, Cognito, SES, CloudWatch
-- 🧱 Building scalable **Node.js / TypeScript / PostgreSQL** APIs and microservices
-- 🧪 Strong on quality: performance testing with **k6 and JMeter**, end-to-end testing with **Jest and Cypress**, CI/CD with **GitHub Actions**
-- 👨‍🏫 Leading teams, running code reviews and setting coding standards
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-### 🛠️ Tech stack
+**🤖 AI engineering**<br/>
+Agents on Amazon Bedrock with Claude and Nova: tool calling, RAG, vector search, memory and guardrails.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,nestjs,react,nextjs,angular,graphql,postgres,mysql,mongodb,dynamodb,elasticsearch,aws,docker,kubernetes,githubactions,jest,cs,dotnet,electron,html,css,git&perline=9" alt="Tech stack" />
+**☁️ Serverless on AWS**<br/>
+Lambda, API Gateway, S3, RDS/Aurora, Cognito, SES and CloudWatch.
+
+**🧱 Backend at scale**<br/>
+Node.js, TypeScript and PostgreSQL APIs and microservices.
+
+  </td>
+    <td width="50%" valign="top">
+
+**🧪 Quality first**<br/>
+k6 and JMeter load testing, Jest and Cypress end-to-end suites, CI/CD with GitHub Actions.
+
+**👥 Leadership**<br/>
+Leading teams, running code reviews and setting coding standards.
+
+**🌐 Languages**<br/>
+English · Bangla
+
+  </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,nestjs,graphql,react,nextjs,redux,angular,electron,materialui&perline=12" alt="Languages and frameworks" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,postgres,mysql,mongodb,dynamodb,elasticsearch,jest,cs,dotnet&perline=12" alt="Cloud, data and tooling" />
 </p>
 
+<details>
+<summary><b>See the full stack</b></summary>
+<br/>
+
 | Area | Skills |
-| --- | --- |
-| **AI & LLMs** | Amazon Bedrock, Bedrock Guardrails, Anthropic Claude, Amazon Nova, RAG, vector search, AI agent tool calling, Claude Code |
+|---|---|
+| **AI & LLMs** | Amazon Bedrock, Bedrock Guardrails, Anthropic Claude, Amazon Nova, RAG, vector search, agent tool calling, Claude Code |
 | **Backend** | Node.js, Express.js, Nest.js, TypeScript, REST, GraphQL, gRPC, tRPC, microservices, Sequelize |
 | **Frontend** | React, Next.js, Redux, Angular, Electron.js, Blueprint.js, Material UI |
 | **Cloud & DevOps** | AWS (Lambda, API Gateway, S3, RDS/Aurora, DynamoDB, Cognito, SES, Amplify, IAM, VPC, CloudWatch), Serverless Framework, Docker, Kubernetes, GitHub Actions, Datadog |
@@ -36,76 +75,104 @@ Senior Software Engineer with **10.5 years** of experience across front-end and 
 | **Microsoft** | ASP.NET Core, MVC, Web API, Entity Framework, LINQ, WPF, WCF |
 | **Other** | Jira, Confluence, Slack, OOP, UML, Crystal Reports, RDLC, Syncfusion |
 
-### 💼 Experience
+</details>
 
-**Senior Software Engineer (Backend & AI Engineering)** · Strivenith Ventures Ltd. (with nFACT) · *Nov 2024 – Present*
-- Leading backend development of **nFACT**, a B2B SaaS platform connecting buyers with verified electrical, fire & life safety, security and automation service providers across the US
-- Led development of the **nFACT AI Agent** on Amazon Bedrock with Claude and Nova: tool calling, RAG, vector search, memory and intelligent vendor search
-- Designed serverless architecture on AWS; optimized PostgreSQL schemas, queries and Lambda performance
-- Integrated Sage, Outreach, Apollo and Mailgun; managed CI/CD across dev, QA, UAT, demo and production
+---
 
-**Senior Software Engineer** · RootNext Solutions (with Greenlight) · *Feb 2023 – Oct 2024*
-- Built performance-testing frameworks with k6 and JMeter and end-to-end test suites with Jest and Cypress for **Greenlight**, a family banking app
+## 💼 Experience
+
+### 🟢 Senior Software Engineer — Backend & AI Engineering
+**Strivenith Ventures Ltd.** (with nFACT) · *Nov 2024 – Present*
+
+- Leading backend development of **nFACT**, a B2B SaaS platform connecting buyers with verified electrical, fire & life safety, security and automation providers across the US
+- Led the **nFACT AI Agent** on Amazon Bedrock with Claude and Nova: tool calling, RAG, vector search, memory and intelligent vendor search
+- Designed the serverless AWS architecture; optimized PostgreSQL schemas, queries and Lambda performance
+- Integrated Sage, Outreach, Apollo and Mailgun; ran CI/CD across dev, QA, UAT, demo and production
+
+### Senior Software Engineer
+**RootNext Solutions** (with Greenlight) · *Feb 2023 – Oct 2024*
+
+- Built k6 and JMeter performance-testing frameworks and Jest/Cypress end-to-end suites for **Greenlight**, a family banking app
 - Set up GitHub Actions pipelines with Slack notifications and Datadog monitoring
 - Worked with Docker, Kubernetes, GraphQL, gRPC, Next.js and Nest.js
 
-**Senior Software Developer** · Renssoft Solutions Ltd. · *Nov 2021 – Feb 2023*
-- Built **Digital RX** (desktop prescription app), **PRS** (web prescription app) and **Market Pro** (data analysis) with React, Electron, GraphQL, AWS Lambda, DynamoDB and Elasticsearch
+<details>
+<summary><b>Earlier roles (2016 – 2023)</b></summary>
+<br/>
 
-**Senior Web Developer** · One ICT Ltd. · *May 2021 – Nov 2021*
-- Built **Bongobaba** (e-commerce), **No Chinta** (health tech) and the **BRRI Rice Solution** app with React, Express, Angular.js and MongoDB
+**Senior Software Developer** · Renssoft Solutions Ltd. · *Nov 2021 – Feb 2023*<br/>
+Built Digital RX (desktop prescriptions), PRS (web prescriptions) and Market Pro (data analysis) with React, Electron, GraphQL, AWS Lambda, DynamoDB and Elasticsearch.
 
-**Senior Programmer** · Aplos Global Limited · *Jan 2019 – May 2021*
-- Built the **APOS ERP** HRM and payroll modules with ASP.NET MVC and SQL Server, including fingerprint-attendance integration
+**Senior Web Developer** · One ICT Ltd. · *May 2021 – Nov 2021*<br/>
+Built Bongobaba (e-commerce), No Chinta (health tech) and the BRRI Rice Solution app with React, Express, Angular.js and MongoDB.
 
-**Programmer** · IPAC Software Limited · *Apr 2016 – Jan 2019*
-- Built **IPAC HRP**, the **EDUSROM** education ERP and the **Online Music Library** for Bangladesh Betar with ASP.NET MVC and SQL Server
+**Senior Programmer** · Aplos Global Limited · *Jan 2019 – May 2021*<br/>
+Built the APOS ERP HRM and payroll modules with ASP.NET MVC and SQL Server, including fingerprint-attendance integration.
 
-### 📌 Key projects
+**Programmer** · IPAC Software Limited · *Apr 2016 – Jan 2019*<br/>
+Built IPAC HRP, the EDUSROM education ERP and the Online Music Library for Bangladesh Betar with ASP.NET MVC and SQL Server.
 
-| Project | Description |
-| --- | --- |
-| **nFACT Platform & AI Agent** | B2B SaaS vendor marketplace with AI-powered search and compliance management |
-| **Greenlight Apps** | Performance and end-to-end testing for a family banking app |
-| **Digital RX / PRS** | Digital prescription writing apps for desktop and web |
-| **BRRI Rice Solution** | Backend and admin panel for the Bangladesh Rice Research Institute app on Google Play |
-| **Bongobaba** | E-commerce platform |
-| **No Chinta** | Health tech platform |
-| **APOS ERP** | Web-based ERP for industry and administration |
-| **IPAC Education ERP** | Education management for schools and colleges |
-| **Online Music Library** | Music library for Bangladesh Betar |
+</details>
 
-### 🧑‍💻 Code on GitHub
+---
+
+## 📌 Featured projects
+
+| | Project | What it is |
+|:-:|---|---|
+| 🤖 | **nFACT Platform & AI Agent** | B2B SaaS vendor marketplace with AI-powered search and compliance management |
+| 💳 | **Greenlight Apps** | Performance and end-to-end testing for a family banking app |
+| 💊 | **Digital RX / PRS** | Digital prescription apps for desktop and web |
+| 🌾 | **BRRI Rice Solution** | Backend and admin panel for the Bangladesh Rice Research Institute app |
+| 🛒 | **Bongobaba** | E-commerce platform |
+| 🩺 | **No Chinta** | Health tech platform |
+| 🏭 | **APOS ERP** | Web-based ERP for industry and administration |
+| 🎓 | **IPAC Education ERP** | Education management for schools and colleges |
+| 🎵 | **Online Music Library** | Music library for Bangladesh Betar |
+
+---
+
+## 🧑‍💻 Open-source work
 
 | Repo | What it is | Stack |
-| --- | --- | --- |
-| [ticketing](https://github.com/raindropplus/ticketing) | Ticketing application | TypeScript |
-| [blog-microservices-app](https://github.com/raindropplus/blog-microservices-app) | Blog built as a set of microservices | TypeScript, Node.js |
-| [bolg-app-tRPC](https://github.com/raindropplus/bolg-app-tRPC) | Blog app with end-to-end type-safe APIs | TypeScript, tRPC |
-| [practice-TDD](https://github.com/raindropplus/practice-TDD) | Test-driven development practice | Node.js, TypeScript, Jest |
-| [K6-performance-test](https://github.com/raindropplus/K6-performance-test) | Load and performance testing scripts | JavaScript, k6 |
-| [next-demo-app](https://github.com/raindropplus/next-demo-app) | Next.js demo application | JavaScript, Next.js |
-| [CoreWebApplication](https://github.com/raindropplus/CoreWebApplication) | .NET Core backend with Angular frontend | C#, Angular |
-| [prettier-eslint-setup-boilerplate](https://github.com/raindropplus/prettier-eslint-setup-boilerplate) | Ready-made ESLint + Prettier setup | Shell |
+|---|---|---|
+| [ticketing](https://github.com/raindropplus/ticketing) | Ticketing application | ![TS](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) |
+| [blog-microservices-app](https://github.com/raindropplus/blog-microservices-app) | Blog built as a set of microservices | ![TS](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) ![Node](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white) |
+| [bolg-app-tRPC](https://github.com/raindropplus/bolg-app-tRPC) | Blog app with end-to-end type-safe APIs | ![TS](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) ![tRPC](https://img.shields.io/badge/-tRPC-2596BE?logo=trpc&logoColor=white) |
+| [practice-TDD](https://github.com/raindropplus/practice-TDD) | Test-driven development practice | ![Jest](https://img.shields.io/badge/-Jest-C21325?logo=jest&logoColor=white) ![TS](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) |
+| [K6-performance-test](https://github.com/raindropplus/K6-performance-test) | Load and performance testing scripts | ![k6](https://img.shields.io/badge/-k6-7D64FF?logo=k6&logoColor=white) |
+| [next-demo-app](https://github.com/raindropplus/next-demo-app) | Next.js demo application | ![Next](https://img.shields.io/badge/-Next.js-000000?logo=nextdotjs&logoColor=white) |
+| [CoreWebApplication](https://github.com/raindropplus/CoreWebApplication) | .NET Core backend with Angular frontend | ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) ![Angular](https://img.shields.io/badge/-Angular-DD0031?logo=angular&logoColor=white) |
+| [prettier-eslint-setup-boilerplate](https://github.com/raindropplus/prettier-eslint-setup-boilerplate) | Ready-made ESLint + Prettier setup | ![Shell](https://img.shields.io/badge/-Shell-4EAA25?logo=gnubash&logoColor=white) |
 
-### 🎓 Education & certifications
+---
 
-- **M.Sc in Mathematics** · Govt. Edward College, Pabna
-- **B.Sc in Mathematics** · Govt. Edward College, Pabna
-- **Microsoft certifications:** 70-480 (HTML5, JavaScript & CSS3), 70-486 (ASP.NET MVC), 70-487 (Azure & Web Services)
-- **Professional Diploma in Enterprise Systems Analysis & Design (C#.NET)** · Daffodil Institute of IT, 900 hours
-- **Web Application Development (.NET)** · BASIS Institute of Technology & Management (BITM)
-- **Node.js API Security Training** · Kontra
+## 🎓 Education & certifications
 
-### 📊 GitHub stats
+- 🎓 **M.Sc in Mathematics** · Govt. Edward College, Pabna
+- 🎓 **B.Sc in Mathematics** · Govt. Edward College, Pabna
+- 🏅 **Microsoft certified:** 70-480 (HTML5, JavaScript & CSS3) · 70-486 (ASP.NET MVC) · 70-487 (Azure & Web Services)
+- 📜 Professional Diploma in Enterprise Systems Analysis & Design (C#.NET) · Daffodil Institute of IT (900 hours)
+- 📜 Web Application Development (.NET) · BASIS Institute of Technology & Management (BITM)
+- 🔐 Node.js API Security Training · Kontra
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=raindropplus&show_icons=true&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raindropplus&layout=compact&hide_border=true" alt="Top languages" />
+---
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=raindropplus&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raindropplus&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=8" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=raindropplus&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
 </p>
 
-### 📫 Get in touch
+---
 
-🌐 Languages: English, Bangla · 📍 Dhaka, Bangladesh
+<p align="center">
+  <b>Open to interesting backend, cloud and AI engineering conversations.</b><br/>
+  <a href="https://www.linkedin.com/in/humayun-kabir-754864119">LinkedIn</a> · <a href="mailto:raindropplus11@gmail.com">raindropplus11@gmail.com</a>
+</p>
 
-Reach me on [LinkedIn](https://www.linkedin.com/in/humayun-kabir-754864119) or at [raindropplus11@gmail.com](mailto:raindropplus11@gmail.com).
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" alt="" />
